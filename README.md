@@ -1,6 +1,6 @@
 # Shelfcast
 
-[![Verify](https://github.com/AshabaJasper/shelfcast/actions/workflows/check.yml/badge.svg)](https://github.com/AshabaJasper/shelfcast/actions/workflows/check.yml) &nbsp; [Design notes](docs/design.md) · [MIT license](LICENSE) · [Ashaba Joshua Jasper](https://ashabajasper.dev)
+[![Verify](https://github.com/AshabaJasper/shelfcast/actions/workflows/check.yml/badge.svg)](https://github.com/AshabaJasper/shelfcast/actions/workflows/check.yml) &nbsp; **[Open live demo](https://shelfcast-ashaba.vercel.app)** · [Design notes](docs/design.md) · [MIT license](LICENSE) · [Ashaba Joshua Jasper](https://ashabajasper.dev)
 
 **Would a better forecast have changed the order?** Shelfcast replays a year of UK online retail sales and turns one-week predictions into a stock-planning exercise.
 
@@ -8,7 +8,7 @@ For bags, gradient boosting reduced mean absolute error by **25.9%** against rep
 
 **Try it** &nbsp; Select **Mugs**, then **Jars**. The baseline wins for jars. Pick any week on the chart, change the available stock and inspect the implied surplus or shortage. Export the 24 predictions as CSV.
 
-![Weekly actual sales, one-step forecasts, residual band and stock planning controls](docs/demo.png)
+[![Weekly actual sales, one-step forecasts, residual band and stock planning controls](docs/demo.png)](https://shelfcast-ashaba.vercel.app)
 
 ## Backtest results
 
