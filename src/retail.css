@@ -1,0 +1,166 @@
+:root {
+  --paper: #f3f0e9;
+  --ink: #12281b;
+  --accent: #164925;
+  --line: #d7d7cd;
+  --muted: #5a655a;
+}
+h1,
+.stat b,
+.plan select,
+.plan b {
+  font-family: Georgia, serif;
+  color: #123f20;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+h1 {
+  font-size: clamp(2.55rem, 5vw, 3.7rem);
+}
+.title select {
+  width: 185px;
+}
+.title label {
+  font-weight: 540;
+}
+.plot,
+.stats,
+.stock {
+  background: white;
+  border: 1px solid #eae7e0;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  padding: 20px 28px;
+  box-shadow: 0 2px 3px #23251604;
+}
+.plot svg {
+  font: 14px "Inter Variable";
+  fill: #455548;
+  width: 100%;
+  min-width: 0;
+  margin-top: 5px;
+}
+rect {
+  cursor: pointer;
+}
+.plot p,
+.legend,
+.plan label,
+.result {
+  font-size: 0.91rem;
+}
+.legend,
+.legend span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+.legend span {
+  gap: 9px;
+}
+.legend span:before {
+  display: block;
+  content: "";
+  width: 31px;
+  border-top: 3px solid #146038;
+}
+.legend span + span:before {
+  border-top: 3px dashed #e86f12;
+}
+.legend span:last-child:before {
+  background: #e3efdf;
+  height: 15px;
+  border: 0;
+  border-radius: 3px;
+}
+.stat:first-child {
+  padding-left: 0;
+}
+.stat b,
+.plan b,
+.plan select {
+  font-size: 2.1rem;
+}
+.plan {
+  display: grid;
+  grid-template-columns: 19% 22% auto max-content;
+  align-items: center;
+  gap: 20px;
+}
+.plan label {
+  font-weight: 570;
+}
+.plan label:first-child {
+  border-right: 1px solid var(--line);
+}
+.plan select,
+.plan b {
+  display: block;
+  line-height: 1.25;
+  margin-top: 3px;
+  border: none;
+  padding: 0;
+}
+.result {
+  margin-top: 16px;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.result strong {
+  color: var(--accent);
+}
+.info {
+  margin-top: 21px;
+}
+.link {
+  background: transparent;
+}
+@media (max-width: 760px) {
+  .plot,
+  .stats,
+  .stock {
+    padding: 15px 12px;
+  }
+  .stat b,
+  .plan select,
+  .plan b {
+    font-size: 1.5rem;
+  }
+  .stat span {
+    font-size: 0.74rem;
+    min-height: 36px;
+  }
+  .plan {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .legend {
+    font-size: 0.7rem;
+    gap: 10px;
+  }
+  .legend span {
+    gap: 4px;
+  }
+  .legend span:before {
+    width: 15px;
+  }
+  .title select {
+    width: 140px;
+  }
+  .plot p {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .plot svg {
+    font-size: 16px;
+  }
+  .stat:first-child {
+    padding-right: 6px;
+  }
+  .stat span {
+    line-height: 1.25;
+  }
+}
