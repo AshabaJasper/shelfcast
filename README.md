@@ -2,7 +2,7 @@
 
 [![Verify](https://github.com/AshabaJasper/shelfcast/actions/workflows/check.yml/badge.svg)](https://github.com/AshabaJasper/shelfcast/actions/workflows/check.yml) &nbsp; **[Open live demo](https://shelfcast-ashaba.vercel.app)** · [Design notes](docs/design.md) · [MIT license](LICENSE) · [Ashaba Joshua Jasper](https://ashabajasper.dev)
 
-**Would a better forecast have changed the order?** Shelfcast replays a year of UK online retail sales and turns one-week predictions into a stock-planning exercise.
+**Would a better forecast have changed the order?** Shelfcast replays a year of sales from a UK retailer shipping to multiple countries and turns one-week predictions into a stock-planning exercise.
 
 For bags, gradient boosting reduced mean absolute error by **25.9%** against repeating last week. Across all eight product families, the model won **three** comparisons. The other five are just as useful when deciding what to deploy.
 
@@ -24,6 +24,8 @@ Each row covers the same 24 Mondays from 20 June to 28 November 2011. Lower mean
 | Hearts | 2,019.1 | **1,908.6** | 17/24 |
 | Jars | 273.9 | **253.0** | 24/24 |
 | Lights | 898.2 | **856.8** | 15/24 |
+
+The demo’s **Compare all groups** table uses the same saved predictions as the chart. The nominal 80% band covers only 14 of 24 weeks for candles. A buyer planning for a busy period should check that shortfall before trusting the upper bound. The band is calibrated on past absolute errors and can lag abrupt shifts.
 
 ## Reproduce the experiment
 

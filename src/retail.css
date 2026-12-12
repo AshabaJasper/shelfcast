@@ -164,3 +164,26 @@ rect {
     line-height: 1.25;
   }
 }
+
+.compare {
+  margin-top: 14px;
+  background: #fff;
+  padding: 16px;
+  border-radius: 10px;
+}
+.compare summary {
+  font-weight: 620;
+  cursor: pointer;
+}
+.compare p {
+  margin: 10px 0;
+}
+.compare [aria-pressed="true"] {
+  background: var(--accent);
+  color: white;
+}
+.compare td,
+.compare th {
+  font-size: 0.86rem;
+  padding: 7px 4px;
+}

@@ -37,3 +37,12 @@ test("includes both wins and losses against persistence", () => {
   const changes = Object.values(groups).map((g) => score(g).change!);
   assert.ok(Math.min(...changes) < 0 && Math.max(...changes) > 0);
 });
+
+test("the documented winners and band counts match the published predictions", () => {
+  const winners = Object.keys(groups).filter(
+    (k) => score(groups[k]).model < score(groups[k]).baseline,
+  );
+  assert.deepEqual(winners.sort(), ["BAG", "CLOCK", "MUG"]);
+  assert.equal(score(groups.CANDLE).inside, 14);
+  assert.equal(score(groups.JAR).inside, 24);
+});

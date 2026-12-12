@@ -173,6 +173,14 @@ function App() {
   }
   const { model, baseline, change, inside } = score(rows),
     { left, short } = plan(w, qty);
+  const comparisons = (Object.keys(names) as Group[]).map((key) => ({
+    key,
+    ...score(data[key]),
+  }));
+  function changeGroup(next: Group) {
+    choose(next);
+    set(data[next][index].pred);
+  }
   const csv = [
     "week,actual,forecast,baseline,low,high",
     ...rows.map((r) =>
@@ -184,7 +192,8 @@ function App() {
       icon={<ChartNoAxesColumnIncreasing size={29} strokeWidth={4} />}
       source={
         <a href="https://doi.org/10.24432/C5BW33">
-          UCI Online Retail · D. Chen · UK sales · CC BY 4.0
+          UCI Online Retail · D. Chen · UK retailer, all destinations · CC BY
+          4.0
         </a>
       }
     >
@@ -196,8 +205,7 @@ function App() {
             value={group}
             onChange={(e) => {
               const g = e.target.value as Group;
-              choose(g);
-              set(data[g][index].pred);
+              changeGroup(g);
             }}
           >
             {(Object.keys(names) as Group[]).map((g) => (
@@ -282,6 +290,47 @@ function App() {
           Export CSV
         </a>
       </div>
+      <details className="compare">
+        <summary>
+          Compare all groups · boosting wins{" "}
+          {comparisons.filter((c) => c.model < c.baseline).length} of{" "}
+          {comparisons.length}
+        </summary>
+        <p className="note">
+          Select a group to update the chart. Errors are mean absolute errors in
+          units. Lower is better.
+        </p>
+        <div className="scroll">
+          <table>
+            <thead>
+              <tr>
+                {["Group", "Boosting", "Last week", "Inside band"].map((h) => (
+                  <th key={h}>{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {comparisons.map((c) => (
+                <tr key={c.key}>
+                  <td>
+                    <button
+                      aria-pressed={group === c.key}
+                      onClick={() => changeGroup(c.key)}
+                    >
+                      {names[c.key]}
+                    </button>
+                  </td>
+                  <td>{c.model.toFixed(1)}</td>
+                  <td>{c.baseline.toFixed(1)}</td>
+                  <td>
+                    {c.inside} / {data[c.key].length}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </details>
     </Frame>
   );
 }
