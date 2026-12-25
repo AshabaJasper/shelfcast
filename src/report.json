@@ -1,0 +1,551 @@
+{
+  "calibrationWeeks": 12,
+  "scoredWeeks": 24,
+  "firstWeek": "2011-06-20",
+  "lastWeek": "2011-11-28",
+  "significance": 0.05,
+  "plausibleHits": [
+    16,
+    22
+  ],
+  "counts": {
+    "winsVsLastWeek": 4,
+    "winsVsBestRule": 2,
+    "solidWinsVsLastWeek": [
+      "BAG"
+    ],
+    "solidLossesVsLastWeek": [],
+    "solidWinsVsBestRule": [],
+    "solidLossesVsBestRule": [],
+    "picksThatWereBest": 0
+  },
+  "groups": {
+    "BAG": {
+      "miss": {
+        "naive": 3792.75,
+        "average": 2886.5,
+        "smooth": 2778.75,
+        "pred": 2760.5
+      },
+      "earlyMiss": {
+        "naive": 4176.5,
+        "average": 3565.666667,
+        "smooth": 3240.583333,
+        "pred": 3437.5
+      },
+      "alpha": 0.4,
+      "bestRule": "smooth",
+      "tests": {
+        "naive": {
+          "rule": "naive",
+          "change": -0.272164,
+          "modelWins": true,
+          "statistic": 3.25492,
+          "p": 0.003488,
+          "adjustedP": 0.027907,
+          "beyondChance": true
+        },
+        "best": {
+          "rule": "smooth",
+          "change": -0.006568,
+          "modelWins": true,
+          "statistic": 0.089861,
+          "p": 0.929176,
+          "adjustedP": 1.0,
+          "beyondChance": false
+        }
+      },
+      "range": {
+        "inside": 19,
+        "weeks": 24,
+        "relativeWidth": 0.747625,
+        "verdict": "about right"
+      },
+      "pick": {
+        "method": "smooth",
+        "wasBest": false
+      }
+    },
+    "MUG": {
+      "miss": {
+        "naive": 1034.375,
+        "average": 803.833333,
+        "smooth": 912.375,
+        "pred": 639.875
+      },
+      "earlyMiss": {
+        "naive": 476.833333,
+        "average": 427.75,
+        "smooth": 457,
+        "pred": 558.666667
+      },
+      "alpha": 0.7,
+      "bestRule": "average",
+      "tests": {
+        "naive": {
+          "rule": "naive",
+          "change": -0.38139,
+          "modelWins": true,
+          "statistic": 2.057385,
+          "p": 0.05116,
+          "adjustedP": 0.35812,
+          "beyondChance": false
+        },
+        "best": {
+          "rule": "average",
+          "change": -0.203971,
+          "modelWins": true,
+          "statistic": 2.061361,
+          "p": 0.050748,
+          "adjustedP": 0.355237,
+          "beyondChance": false
+        }
+      },
+      "range": {
+        "inside": 20,
+        "weeks": 24,
+        "relativeWidth": 1.491856,
+        "verdict": "about right"
+      },
+      "pick": {
+        "method": "average",
+        "wasBest": false
+      }
+    },
+    "CLOCK": {
+      "miss": {
+        "naive": 450.916667,
+        "average": 367.125,
+        "smooth": 334.958333,
+        "pred": 353.5
+      },
+      "earlyMiss": {
+        "naive": 355.25,
+        "average": 366.833333,
+        "smooth": 339.333333,
+        "pred": 227.25
+      },
+      "alpha": 0.1,
+      "bestRule": "smooth",
+      "tests": {
+        "naive": {
+          "rule": "naive",
+          "change": -0.216041,
+          "modelWins": true,
+          "statistic": 1.576906,
+          "p": 0.128473,
+          "adjustedP": 0.77084,
+          "beyondChance": false
+        },
+        "best": {
+          "rule": "smooth",
+          "change": 0.055355,
+          "modelWins": false,
+          "statistic": -0.600939,
+          "p": 0.553757,
+          "adjustedP": 1.0,
+          "beyondChance": false
+        }
+      },
+      "range": {
+        "inside": 14,
+        "weeks": 24,
+        "relativeWidth": 0.903754,
+        "verdict": "too narrow"
+      },
+      "pick": {
+        "method": "pred",
+        "wasBest": false
+      }
+    },
+    "CANDLE": {
+      "miss": {
+        "naive": 351.458333,
+        "average": 356.083333,
+        "smooth": 336.833333,
+        "pred": 339.833333
+      },
+      "earlyMiss": {
+        "naive": 305,
+        "average": 270.083333,
+        "smooth": 248.166667,
+        "pred": 232.25
+      },
+      "alpha": 0.2,
+      "bestRule": "smooth",
+      "tests": {
+        "naive": {
+          "rule": "naive",
+          "change": -0.033076,
+          "modelWins": true,
+          "statistic": 0.136358,
+          "p": 0.892725,
+          "adjustedP": 1.0,
+          "beyondChance": false
+        },
+        "best": {
+          "rule": "smooth",
+          "change": 0.008906,
+          "modelWins": false,
+          "statistic": -0.129177,
+          "p": 0.898341,
+          "adjustedP": 1.0,
+          "beyondChance": false
+        }
+      },
+      "range": {
+        "inside": 16,
+        "weeks": 24,
+        "relativeWidth": 0.966915,
+        "verdict": "about right"
+      },
+      "pick": {
+        "method": "pred",
+        "wasBest": false
+      }
+    },
+    "BOX": {
+      "miss": {
+        "naive": 982.291667,
+        "average": 944.208333,
+        "smooth": 937.958333,
+        "pred": 1059.125
+      },
+      "earlyMiss": {
+        "naive": 933.333333,
+        "average": 1186.75,
+        "smooth": 955.5,
+        "pred": 861.083333
+      },
+      "alpha": 0.9,
+      "bestRule": "smooth",
+      "tests": {
+        "naive": {
+          "rule": "naive",
+          "change": 0.078218,
+          "modelWins": false,
+          "statistic": -0.517252,
+          "p": 0.60992,
+          "adjustedP": 1.0,
+          "beyondChance": false
+        },
+        "best": {
+          "rule": "smooth",
+          "change": 0.129181,
+          "modelWins": false,
+          "statistic": -0.876606,
+          "p": 0.389765,
+          "adjustedP": 1.0,
+          "beyondChance": false
+        }
+      },
+      "range": {
+        "inside": 19,
+        "weeks": 24,
+        "relativeWidth": 0.727328,
+        "verdict": "about right"
+      },
+      "pick": {
+        "method": "pred",
+        "wasBest": false
+      }
+    },
+    "HEART": {
+      "miss": {
+        "naive": 1941.083333,
+        "average": 1734.625,
+        "smooth": 2417.375,
+        "pred": 2067.208333
+      },
+      "earlyMiss": {
+        "naive": 1515.583333,
+        "average": 1344.75,
+        "smooth": 1298.166667,
+        "pred": 1407.75
+      },
+      "alpha": 0.1,
+      "bestRule": "average",
+      "tests": {
+        "naive": {
+          "rule": "naive",
+          "change": 0.064977,
+          "modelWins": false,
+          "statistic": -0.471719,
+          "p": 0.641572,
+          "adjustedP": 1.0,
+          "beyondChance": false
+        },
+        "best": {
+          "rule": "average",
+          "change": 0.191732,
+          "modelWins": false,
+          "statistic": -2.026004,
+          "p": 0.054516,
+          "adjustedP": 0.355237,
+          "beyondChance": false
+        }
+      },
+      "range": {
+        "inside": 17,
+        "weeks": 24,
+        "relativeWidth": 0.641029,
+        "verdict": "about right"
+      },
+      "pick": {
+        "method": "smooth",
+        "wasBest": false
+      }
+    },
+    "JAR": {
+      "miss": {
+        "naive": 249.666667,
+        "average": 223.791667,
+        "smooth": 222.25,
+        "pred": 275.208333
+      },
+      "earlyMiss": {
+        "naive": 652.166667,
+        "average": 600,
+        "smooth": 559.666667,
+        "pred": 537.833333
+      },
+      "alpha": 0.3,
+      "bestRule": "smooth",
+      "tests": {
+        "naive": {
+          "rule": "naive",
+          "change": 0.102303,
+          "modelWins": false,
+          "statistic": -0.805992,
+          "p": 0.428503,
+          "adjustedP": 1.0,
+          "beyondChance": false
+        },
+        "best": {
+          "rule": "smooth",
+          "change": 0.238283,
+          "modelWins": false,
+          "statistic": -2.390828,
+          "p": 0.025385,
+          "adjustedP": 0.20308,
+          "beyondChance": false
+        }
+      },
+      "range": {
+        "inside": 24,
+        "weeks": 24,
+        "relativeWidth": 1.12223,
+        "verdict": "too wide"
+      },
+      "pick": {
+        "method": "pred",
+        "wasBest": false
+      }
+    },
+    "LIGHT": {
+      "miss": {
+        "naive": 853.5,
+        "average": 740.875,
+        "smooth": 935.875,
+        "pred": 914.125
+      },
+      "earlyMiss": {
+        "naive": 288.083333,
+        "average": 319.833333,
+        "smooth": 304.666667,
+        "pred": 291.583333
+      },
+      "alpha": 0.1,
+      "bestRule": "average",
+      "tests": {
+        "naive": {
+          "rule": "naive",
+          "change": 0.071031,
+          "modelWins": false,
+          "statistic": -0.413996,
+          "p": 0.682712,
+          "adjustedP": 1.0,
+          "beyondChance": false
+        },
+        "best": {
+          "rule": "average",
+          "change": 0.233845,
+          "modelWins": false,
+          "statistic": -1.648011,
+          "p": 0.112945,
+          "adjustedP": 0.564727,
+          "beyondChance": false
+        }
+      },
+      "range": {
+        "inside": 15,
+        "weeks": 24,
+        "relativeWidth": 1.111792,
+        "verdict": "too narrow"
+      },
+      "pick": {
+        "method": "naive",
+        "wasBest": false
+      }
+    }
+  },
+  "sameWeekCancellations": {
+    "counts": {
+      "winsVsLastWeek": 4,
+      "winsVsBestRule": 1,
+      "solidWinsVsLastWeek": [],
+      "solidLossesVsLastWeek": [],
+      "solidWinsVsBestRule": [],
+      "solidLossesVsBestRule": [],
+      "picksThatWereBest": 2
+    },
+    "vsLastWeek": {
+      "BAG": {
+        "rule": "naive",
+        "change": -0.24144,
+        "modelWins": true,
+        "statistic": 2.700496,
+        "p": 0.012765,
+        "adjustedP": 0.102117,
+        "beyondChance": false
+      },
+      "MUG": {
+        "rule": "naive",
+        "change": -0.398319,
+        "modelWins": true,
+        "statistic": 2.297132,
+        "p": 0.031049,
+        "adjustedP": 0.217343,
+        "beyondChance": false
+      },
+      "CLOCK": {
+        "rule": "naive",
+        "change": -0.227294,
+        "modelWins": true,
+        "statistic": 1.653821,
+        "p": 0.111749,
+        "adjustedP": 0.670496,
+        "beyondChance": false
+      },
+      "CANDLE": {
+        "rule": "naive",
+        "change": -0.028722,
+        "modelWins": true,
+        "statistic": 0.126567,
+        "p": 0.900383,
+        "adjustedP": 1.0,
+        "beyondChance": false
+      },
+      "BOX": {
+        "rule": "naive",
+        "change": 0.007306,
+        "modelWins": false,
+        "statistic": -0.07045,
+        "p": 0.944444,
+        "adjustedP": 1.0,
+        "beyondChance": false
+      },
+      "HEART": {
+        "rule": "naive",
+        "change": 0.094089,
+        "modelWins": false,
+        "statistic": -0.649437,
+        "p": 0.522489,
+        "adjustedP": 1.0,
+        "beyondChance": false
+      },
+      "JAR": {
+        "rule": "naive",
+        "change": 0.156797,
+        "modelWins": false,
+        "statistic": -1.241055,
+        "p": 0.227095,
+        "adjustedP": 1.0,
+        "beyondChance": false
+      },
+      "LIGHT": {
+        "rule": "naive",
+        "change": 0.065899,
+        "modelWins": false,
+        "statistic": -0.387339,
+        "p": 0.702067,
+        "adjustedP": 1.0,
+        "beyondChance": false
+      }
+    }
+  },
+  "settings": [
+    {
+      "n_estimators": 24,
+      "max_depth": 1,
+      "used": false,
+      "winsVsLastWeek": 4,
+      "winsVsBestRule": 2,
+      "earlyRelativeMiss": 0.899888
+    },
+    {
+      "n_estimators": 24,
+      "max_depth": 2,
+      "used": false,
+      "winsVsLastWeek": 4,
+      "winsVsBestRule": 2,
+      "earlyRelativeMiss": 0.89626
+    },
+    {
+      "n_estimators": 24,
+      "max_depth": 3,
+      "used": false,
+      "winsVsLastWeek": 3,
+      "winsVsBestRule": 1,
+      "earlyRelativeMiss": 0.904865
+    },
+    {
+      "n_estimators": 48,
+      "max_depth": 1,
+      "used": false,
+      "winsVsLastWeek": 4,
+      "winsVsBestRule": 2,
+      "earlyRelativeMiss": 0.896252
+    },
+    {
+      "n_estimators": 48,
+      "max_depth": 2,
+      "used": true,
+      "winsVsLastWeek": 4,
+      "winsVsBestRule": 2,
+      "earlyRelativeMiss": 0.885515
+    },
+    {
+      "n_estimators": 48,
+      "max_depth": 3,
+      "used": false,
+      "winsVsLastWeek": 3,
+      "winsVsBestRule": 1,
+      "earlyRelativeMiss": 0.900375
+    },
+    {
+      "n_estimators": 96,
+      "max_depth": 1,
+      "used": false,
+      "winsVsLastWeek": 4,
+      "winsVsBestRule": 1,
+      "earlyRelativeMiss": 0.896572
+    },
+    {
+      "n_estimators": 96,
+      "max_depth": 2,
+      "used": false,
+      "winsVsLastWeek": 4,
+      "winsVsBestRule": 2,
+      "earlyRelativeMiss": 0.888391
+    },
+    {
+      "n_estimators": 96,
+      "max_depth": 3,
+      "used": false,
+      "winsVsLastWeek": 3,
+      "winsVsBestRule": 1,
+      "earlyRelativeMiss": 0.906184
+    }
+  ]
+}

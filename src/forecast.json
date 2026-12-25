@@ -2,1553 +2,1937 @@
   "BAG": [
     {
       "week": "2011-06-20",
-      "actual": 12529,
-      "pred": 13444,
-      "naive": 12496,
-      "low": 5937,
-      "high": 20951
+      "actual": 12429,
+      "pred": 13183,
+      "naive": 12475,
+      "average": 11424,
+      "smooth": 11782,
+      "low": 6322,
+      "high": 20044
     },
     {
       "week": "2011-06-27",
-      "actual": 12972,
-      "pred": 12842,
-      "naive": 12529,
-      "low": 5335,
-      "high": 20349
+      "actual": 12946,
+      "pred": 12307,
+      "naive": 12429,
+      "average": 11276,
+      "smooth": 12041,
+      "low": 5446,
+      "high": 19168
     },
     {
       "week": "2011-07-04",
-      "actual": 15006,
-      "pred": 12744,
-      "naive": 12972,
-      "low": 7802,
-      "high": 17686
+      "actual": 15004,
+      "pred": 12504,
+      "naive": 12946,
+      "average": 12339,
+      "smooth": 12403,
+      "low": 7463,
+      "high": 17545
     },
     {
       "week": "2011-07-11",
-      "actual": 7782,
-      "pred": 12991,
-      "naive": 15006,
-      "low": 8049,
-      "high": 17933
+      "actual": 7752,
+      "pred": 12392,
+      "naive": 15004,
+      "average": 13214,
+      "smooth": 13443,
+      "low": 7351,
+      "high": 17433
     },
     {
       "week": "2011-07-18",
-      "actual": 13709,
-      "pred": 12559,
-      "naive": 7782,
-      "low": 7350,
-      "high": 17768
+      "actual": 13580,
+      "pred": 12195,
+      "naive": 7752,
+      "average": 12033,
+      "smooth": 11167,
+      "low": 7154,
+      "high": 17236
     },
     {
       "week": "2011-07-25",
-      "actual": 12434,
-      "pred": 13662,
-      "naive": 13709,
-      "low": 8453,
-      "high": 18871
+      "actual": 12328,
+      "pred": 13238,
+      "naive": 13580,
+      "average": 12320,
+      "smooth": 12132,
+      "low": 8197,
+      "high": 18279
     },
     {
       "week": "2011-08-01",
-      "actual": 14984,
-      "pred": 13391,
-      "naive": 12434,
-      "low": 8182,
-      "high": 18600
+      "actual": 14968,
+      "pred": 13423,
+      "naive": 12328,
+      "average": 12166,
+      "smooth": 12210,
+      "low": 8382,
+      "high": 18464
     },
     {
       "week": "2011-08-08",
-      "actual": 17430,
-      "pred": 13281,
-      "naive": 14984,
-      "low": 8339,
-      "high": 18223
+      "actual": 17428,
+      "pred": 13333,
+      "naive": 14968,
+      "average": 12157,
+      "smooth": 13313,
+      "low": 8378,
+      "high": 18288
     },
     {
       "week": "2011-08-15",
-      "actual": 14569,
-      "pred": 16540,
-      "naive": 17430,
-      "low": 11598,
-      "high": 21482
+      "actual": 14559,
+      "pred": 15872,
+      "naive": 17428,
+      "average": 14576,
+      "smooth": 14959,
+      "low": 10917,
+      "high": 20827
     },
     {
       "week": "2011-08-22",
-      "actual": 16701,
-      "pred": 15930,
-      "naive": 14569,
-      "low": 10988,
-      "high": 20872
+      "actual": 16680,
+      "pred": 15703,
+      "naive": 14559,
+      "average": 14821,
+      "smooth": 14799,
+      "low": 10748,
+      "high": 20658
     },
     {
       "week": "2011-08-29",
       "actual": 9296,
-      "pred": 16693,
-      "naive": 16701,
-      "low": 11751,
-      "high": 21635
+      "pred": 15862,
+      "naive": 16680,
+      "average": 15909,
+      "smooth": 15551,
+      "low": 10907,
+      "high": 20817
     },
     {
       "week": "2011-09-05",
-      "actual": 13056,
-      "pred": 15075,
+      "actual": 12917,
+      "pred": 14492,
       "naive": 9296,
-      "low": 9866,
-      "high": 20284
+      "average": 14491,
+      "smooth": 13049,
+      "low": 9451,
+      "high": 19533
     },
     {
       "week": "2011-09-12",
-      "actual": 14061,
-      "pred": 14965,
-      "naive": 13056,
-      "low": 10023,
-      "high": 19907
+      "actual": 14059,
+      "pred": 14682,
+      "naive": 12917,
+      "average": 13363,
+      "smooth": 12996,
+      "low": 9727,
+      "high": 19637
     },
     {
       "week": "2011-09-19",
-      "actual": 17252,
-      "pred": 14353,
-      "naive": 14061,
-      "low": 9411,
-      "high": 19295
+      "actual": 17216,
+      "pred": 14546,
+      "naive": 14059,
+      "average": 13238,
+      "smooth": 13421,
+      "low": 9591,
+      "high": 19501
     },
     {
       "week": "2011-09-26",
-      "actual": 11402,
-      "pred": 16310,
-      "naive": 17252,
-      "low": 11368,
-      "high": 21252
+      "actual": 11380,
+      "pred": 16576,
+      "naive": 17216,
+      "average": 13372,
+      "smooth": 14939,
+      "low": 11621,
+      "high": 21531
     },
     {
       "week": "2011-10-03",
-      "actual": 21378,
-      "pred": 13805,
-      "naive": 11402,
-      "low": 8863,
-      "high": 18747
+      "actual": 19707,
+      "pred": 13488,
+      "naive": 11380,
+      "average": 13893,
+      "smooth": 13516,
+      "low": 8447,
+      "high": 18529
     },
     {
       "week": "2011-10-10",
-      "actual": 10314,
-      "pred": 14595,
-      "naive": 21378,
-      "low": 9386,
-      "high": 19804
+      "actual": 9338,
+      "pred": 14849,
+      "naive": 19707,
+      "average": 15590,
+      "smooth": 15992,
+      "low": 9653,
+      "high": 20045
     },
     {
       "week": "2011-10-17",
-      "actual": 11949,
-      "pred": 14554,
-      "naive": 10314,
-      "low": 9612,
-      "high": 19496
+      "actual": 11889,
+      "pred": 14029,
+      "naive": 9338,
+      "average": 14410,
+      "smooth": 13330,
+      "low": 8833,
+      "high": 19225
     },
     {
       "week": "2011-10-24",
-      "actual": 14454,
-      "pred": 12129,
-      "naive": 11949,
-      "low": 7187,
-      "high": 17071
+      "actual": 13292,
+      "pred": 11904,
+      "naive": 11889,
+      "average": 13078,
+      "smooth": 12754,
+      "low": 6708,
+      "high": 17100
     },
     {
       "week": "2011-10-31",
-      "actual": 12406,
-      "pred": 13799,
-      "naive": 14454,
-      "low": 8857,
-      "high": 18741
+      "actual": 12206,
+      "pred": 12863,
+      "naive": 13292,
+      "average": 13556,
+      "smooth": 12969,
+      "low": 7667,
+      "high": 18059
     },
     {
       "week": "2011-11-07",
-      "actual": 23300,
-      "pred": 13298,
-      "naive": 12406,
-      "low": 8356,
-      "high": 18240
+      "actual": 22000,
+      "pred": 13161,
+      "naive": 12206,
+      "average": 11681,
+      "smooth": 12664,
+      "low": 7965,
+      "high": 18357
     },
     {
       "week": "2011-11-14",
-      "actual": 18663,
-      "pred": 15956,
-      "naive": 23300,
-      "low": 10747,
-      "high": 21165
+      "actual": 18660,
+      "pred": 15452,
+      "naive": 22000,
+      "average": 14847,
+      "smooth": 16398,
+      "low": 9941,
+      "high": 20963
     },
     {
       "week": "2011-11-21",
-      "actual": 14797,
-      "pred": 16485,
-      "naive": 18663,
-      "low": 11543,
-      "high": 21427
+      "actual": 14767,
+      "pred": 15352,
+      "naive": 18660,
+      "average": 16540,
+      "smooth": 17303,
+      "low": 10156,
+      "high": 20548
     },
     {
       "week": "2011-11-28",
-      "actual": 16897,
-      "pred": 15233,
-      "naive": 14797,
-      "low": 10291,
-      "high": 20175
+      "actual": 16847,
+      "pred": 14530,
+      "naive": 14767,
+      "average": 16908,
+      "smooth": 16289,
+      "low": 9334,
+      "high": 19726
     }
   ],
   "MUG": [
     {
       "week": "2011-06-20",
       "actual": 739,
-      "pred": 1224,
+      "pred": 1200,
       "naive": 1367,
-      "low": 117,
-      "high": 2331
+      "average": 1041,
+      "smooth": 1222,
+      "low": 118,
+      "high": 2282
     },
     {
       "week": "2011-06-27",
-      "actual": 3777,
-      "pred": 1019,
+      "actual": 1660,
+      "pred": 1026,
       "naive": 739,
+      "average": 928,
+      "smooth": 884,
       "low": 0,
-      "high": 2126
+      "high": 2108
     },
     {
       "week": "2011-07-04",
-      "actual": 1086,
-      "pred": 896,
-      "naive": 3777,
+      "actual": 1062,
+      "pred": 895,
+      "naive": 1660,
+      "average": 1163,
+      "smooth": 1427,
       "low": 0,
-      "high": 2003
+      "high": 1901
     },
     {
       "week": "2011-07-11",
-      "actual": 960,
-      "pred": 960,
-      "naive": 1086,
+      "actual": 901,
+      "pred": 1005,
+      "naive": 1062,
+      "average": 1207,
+      "smooth": 1172,
       "low": 0,
-      "high": 2067
+      "high": 2011
     },
     {
       "week": "2011-07-18",
-      "actual": 1139,
-      "pred": 946,
-      "naive": 960,
+      "actual": 1138,
+      "pred": 859,
+      "naive": 901,
+      "average": 1090,
+      "smooth": 982,
       "low": 0,
-      "high": 2053
+      "high": 1865
     },
     {
       "week": "2011-07-25",
       "actual": 1110,
-      "pred": 1180,
-      "naive": 1139,
-      "low": 73,
-      "high": 2287
+      "pred": 1130,
+      "naive": 1138,
+      "average": 1190,
+      "smooth": 1091,
+      "low": 124,
+      "high": 2136
     },
     {
       "week": "2011-08-01",
       "actual": 745,
-      "pred": 1153,
+      "pred": 1116,
       "naive": 1110,
-      "low": 46,
-      "high": 2260
+      "average": 1053,
+      "smooth": 1104,
+      "low": 110,
+      "high": 2122
     },
     {
       "week": "2011-08-08",
       "actual": 735,
-      "pred": 1096,
+      "pred": 1065,
       "naive": 745,
-      "low": 59,
-      "high": 2133
+      "average": 974,
+      "smooth": 853,
+      "low": 289,
+      "high": 1841
     },
     {
       "week": "2011-08-15",
-      "actual": 2899,
-      "pred": 980,
+      "actual": 2875,
+      "pred": 993,
       "naive": 735,
-      "low": 0,
-      "high": 2017
+      "average": 932,
+      "smooth": 770,
+      "low": 217,
+      "high": 1769
     },
     {
       "week": "2011-08-22",
       "actual": 856,
-      "pred": 1294,
-      "naive": 2899,
-      "low": 187,
-      "high": 2401
+      "pred": 1270,
+      "naive": 2875,
+      "average": 1366,
+      "smooth": 2244,
+      "low": 264,
+      "high": 2276
     },
     {
       "week": "2011-08-29",
       "actual": 1190,
-      "pred": 1120,
+      "pred": 1112,
       "naive": 856,
-      "low": 13,
-      "high": 2227
+      "average": 1303,
+      "smooth": 1272,
+      "low": 106,
+      "high": 2118
     },
     {
       "week": "2011-09-05",
       "actual": 1553,
-      "pred": 972,
+      "pred": 971,
       "naive": 1190,
+      "average": 1414,
+      "smooth": 1215,
       "low": 0,
-      "high": 2079
+      "high": 1977
     },
     {
       "week": "2011-09-12",
       "actual": 849,
-      "pred": 1103,
+      "pred": 1176,
       "naive": 1553,
-      "low": 66,
-      "high": 2140
+      "average": 1618,
+      "smooth": 1452,
+      "low": 400,
+      "high": 1952
     },
     {
       "week": "2011-09-19",
-      "actual": 3513,
-      "pred": 1031,
+      "actual": 3501,
+      "pred": 1020,
       "naive": 849,
-      "low": 0,
-      "high": 2068
+      "average": 1112,
+      "smooth": 1030,
+      "low": 244,
+      "high": 1796
     },
     {
       "week": "2011-09-26",
       "actual": 1223,
-      "pred": 1596,
-      "naive": 3513,
-      "low": 489,
-      "high": 2703
+      "pred": 1588,
+      "naive": 3501,
+      "average": 1773,
+      "smooth": 2760,
+      "low": 582,
+      "high": 2594
     },
     {
       "week": "2011-10-03",
-      "actual": 1477,
-      "pred": 1245,
+      "actual": 1465,
+      "pred": 1253,
       "naive": 1223,
-      "low": 138,
-      "high": 2352
+      "average": 1782,
+      "smooth": 1684,
+      "low": 247,
+      "high": 2259
     },
     {
       "week": "2011-10-10",
-      "actual": 1484,
-      "pred": 1353,
-      "naive": 1477,
-      "low": 246,
-      "high": 2460
+      "actual": 1448,
+      "pred": 1345,
+      "naive": 1465,
+      "average": 1760,
+      "smooth": 1531,
+      "low": 339,
+      "high": 2351
     },
     {
       "week": "2011-10-17",
-      "actual": 1513,
-      "pred": 1589,
-      "naive": 1484,
-      "low": 552,
-      "high": 2626
+      "actual": 1501,
+      "pred": 1548,
+      "naive": 1448,
+      "average": 1909,
+      "smooth": 1473,
+      "low": 772,
+      "high": 2324
     },
     {
       "week": "2011-10-24",
-      "actual": 780,
-      "pred": 1649,
-      "naive": 1513,
-      "low": 612,
-      "high": 2686
+      "actual": 768,
+      "pred": 1597,
+      "naive": 1501,
+      "average": 1409,
+      "smooth": 1493,
+      "low": 821,
+      "high": 2373
     },
     {
       "week": "2011-10-31",
       "actual": 6241,
-      "pred": 1311,
-      "naive": 780,
-      "low": 274,
-      "high": 2348
+      "pred": 1316,
+      "naive": 768,
+      "average": 1296,
+      "smooth": 985,
+      "low": 487,
+      "high": 2145
     },
     {
       "week": "2011-11-07",
-      "actual": 2011,
-      "pred": 1873,
+      "actual": 1975,
+      "pred": 1791,
       "naive": 6241,
-      "low": 766,
-      "high": 2980
+      "average": 2490,
+      "smooth": 4664,
+      "low": 785,
+      "high": 2797
     },
     {
       "week": "2011-11-14",
-      "actual": 1976,
-      "pred": 1849,
-      "naive": 2011,
-      "low": 742,
-      "high": 2956
+      "actual": 1498,
+      "pred": 1824,
+      "naive": 1975,
+      "average": 2621,
+      "smooth": 2782,
+      "low": 818,
+      "high": 2830
     },
     {
       "week": "2011-11-21",
-      "actual": 1497,
-      "pred": 1729,
-      "naive": 1976,
-      "low": 692,
-      "high": 2766
+      "actual": 1425,
+      "pred": 1429,
+      "naive": 1498,
+      "average": 2620,
+      "smooth": 1883,
+      "low": 600,
+      "high": 2258
     },
     {
       "week": "2011-11-28",
-      "actual": 1484,
-      "pred": 1821,
-      "naive": 1497,
-      "low": 784,
-      "high": 2858
+      "actual": 1478,
+      "pred": 1246,
+      "naive": 1425,
+      "average": 2785,
+      "smooth": 1562,
+      "low": 417,
+      "high": 2075
     }
   ],
   "CLOCK": [
     {
       "week": "2011-06-20",
-      "actual": 585,
-      "pred": 325,
-      "naive": 486,
-      "low": 80,
-      "high": 570
+      "actual": 580,
+      "pred": 333,
+      "naive": 485,
+      "average": 318,
+      "smooth": 424,
+      "low": 109,
+      "high": 557
     },
     {
       "week": "2011-06-27",
       "actual": 569,
-      "pred": 377,
-      "naive": 585,
-      "low": 117,
-      "high": 637
+      "pred": 357,
+      "naive": 580,
+      "average": 393,
+      "smooth": 440,
+      "low": 110,
+      "high": 604
     },
     {
       "week": "2011-07-04",
-      "actual": 666,
-      "pred": 398,
+      "actual": 664,
+      "pred": 387,
       "naive": 569,
-      "low": 153,
-      "high": 643
+      "average": 460,
+      "smooth": 453,
+      "low": 163,
+      "high": 611
     },
     {
       "week": "2011-07-11",
       "actual": 851,
-      "pred": 544,
-      "naive": 666,
-      "low": 284,
-      "high": 804
+      "pred": 524,
+      "naive": 664,
+      "average": 574,
+      "smooth": 474,
+      "low": 277,
+      "high": 771
     },
     {
       "week": "2011-07-18",
-      "actual": 1177,
-      "pred": 591,
+      "actual": 1176,
+      "pred": 592,
       "naive": 851,
-      "low": 323,
-      "high": 859
+      "average": 666,
+      "smooth": 511,
+      "low": 315,
+      "high": 869
     },
     {
       "week": "2011-07-25",
-      "actual": 680,
-      "pred": 707,
-      "naive": 1177,
-      "low": 400,
-      "high": 1014
+      "actual": 672,
+      "pred": 695,
+      "naive": 1176,
+      "average": 815,
+      "smooth": 578,
+      "low": 368,
+      "high": 1022
     },
     {
       "week": "2011-08-01",
-      "actual": 1066,
-      "pred": 603,
-      "naive": 680,
-      "low": 296,
-      "high": 910
+      "actual": 1030,
+      "pred": 611,
+      "naive": 672,
+      "average": 841,
+      "smooth": 587,
+      "low": 284,
+      "high": 938
     },
     {
       "week": "2011-08-08",
-      "actual": 488,
-      "pred": 790,
-      "naive": 1066,
-      "low": 483,
-      "high": 1097
+      "actual": 483,
+      "pred": 741,
+      "naive": 1030,
+      "average": 932,
+      "smooth": 632,
+      "low": 414,
+      "high": 1068
     },
     {
       "week": "2011-08-15",
-      "actual": 977,
+      "actual": 975,
       "pred": 808,
-      "naive": 488,
-      "low": 501,
-      "high": 1115
+      "naive": 483,
+      "average": 840,
+      "smooth": 617,
+      "low": 481,
+      "high": 1135
     },
     {
       "week": "2011-08-22",
       "actual": 2019,
-      "pred": 998,
-      "naive": 977,
-      "low": 691,
-      "high": 1305
+      "pred": 925,
+      "naive": 975,
+      "average": 790,
+      "smooth": 653,
+      "low": 598,
+      "high": 1252
     },
     {
       "week": "2011-08-29",
       "actual": 800,
-      "pred": 1235,
+      "pred": 1245,
       "naive": 2019,
-      "low": 772,
-      "high": 1698
+      "average": 1127,
+      "smooth": 789,
+      "low": 826,
+      "high": 1664
     },
     {
       "week": "2011-09-05",
       "actual": 915,
-      "pred": 1002,
+      "pred": 1011,
       "naive": 800,
-      "low": 539,
-      "high": 1465
+      "average": 1069,
+      "smooth": 790,
+      "low": 566,
+      "high": 1456
     },
     {
       "week": "2011-09-12",
       "actual": 669,
-      "pred": 863,
+      "pred": 842,
       "naive": 915,
-      "low": 428,
-      "high": 1298
+      "average": 1177,
+      "smooth": 803,
+      "low": 423,
+      "high": 1261
     },
     {
       "week": "2011-09-19",
-      "actual": 1027,
-      "pred": 896,
+      "actual": 1015,
+      "pred": 893,
       "naive": 669,
-      "low": 461,
-      "high": 1331
+      "average": 1101,
+      "smooth": 789,
+      "low": 474,
+      "high": 1312
     },
     {
       "week": "2011-09-26",
       "actual": 891,
-      "pred": 1043,
-      "naive": 1027,
-      "low": 608,
-      "high": 1478
+      "pred": 1040,
+      "naive": 1015,
+      "average": 850,
+      "smooth": 812,
+      "low": 621,
+      "high": 1459
     },
     {
       "week": "2011-10-03",
-      "actual": 1536,
-      "pred": 921,
+      "actual": 1534,
+      "pred": 914,
       "naive": 891,
-      "low": 486,
-      "high": 1356
+      "average": 872,
+      "smooth": 820,
+      "low": 495,
+      "high": 1333
     },
     {
       "week": "2011-10-10",
       "actual": 549,
-      "pred": 1058,
-      "naive": 1536,
-      "low": 595,
-      "high": 1521
+      "pred": 1011,
+      "naive": 1534,
+      "average": 1027,
+      "smooth": 891,
+      "low": 566,
+      "high": 1456
     },
     {
       "week": "2011-10-17",
-      "actual": 587,
-      "pred": 921,
+      "actual": 583,
+      "pred": 897,
       "naive": 549,
-      "low": 458,
-      "high": 1384
+      "average": 997,
+      "smooth": 857,
+      "low": 452,
+      "high": 1342
     },
     {
       "week": "2011-10-24",
-      "actual": 2096,
-      "pred": 695,
-      "naive": 587,
-      "low": 232,
-      "high": 1158
+      "actual": 2087,
+      "pred": 708,
+      "naive": 583,
+      "average": 889,
+      "smooth": 830,
+      "low": 263,
+      "high": 1153
     },
     {
       "week": "2011-10-31",
       "actual": 1205,
-      "pred": 1100,
-      "naive": 2096,
-      "low": 591,
-      "high": 1609
+      "pred": 1105,
+      "naive": 2087,
+      "average": 1188,
+      "smooth": 955,
+      "low": 643,
+      "high": 1567
     },
     {
       "week": "2011-11-07",
-      "actual": 977,
-      "pred": 1146,
+      "actual": 976,
+      "pred": 1265,
       "naive": 1205,
-      "low": 637,
-      "high": 1655
+      "average": 1106,
+      "smooth": 980,
+      "low": 803,
+      "high": 1727
     },
     {
       "week": "2011-11-14",
-      "actual": 926,
-      "pred": 1113,
-      "naive": 977,
-      "low": 604,
-      "high": 1622
+      "actual": 925,
+      "pred": 1129,
+      "naive": 976,
+      "average": 1213,
+      "smooth": 980,
+      "low": 667,
+      "high": 1591
     },
     {
       "week": "2011-11-21",
-      "actual": 738,
-      "pred": 984,
-      "naive": 926,
-      "low": 521,
-      "high": 1447
+      "actual": 735,
+      "pred": 911,
+      "naive": 925,
+      "average": 1298,
+      "smooth": 974,
+      "low": 466,
+      "high": 1356
     },
     {
       "week": "2011-11-28",
       "actual": 1331,
-      "pred": 961,
-      "naive": 738,
-      "low": 498,
-      "high": 1424
+      "pred": 984,
+      "naive": 735,
+      "average": 960,
+      "smooth": 950,
+      "low": 539,
+      "high": 1429
     }
   ],
   "CANDLE": [
     {
       "week": "2011-06-20",
       "actual": 405,
-      "pred": 566,
-      "naive": 363,
-      "low": 200,
-      "high": 932
+      "pred": 574,
+      "naive": 359,
+      "average": 457,
+      "smooth": 552,
+      "low": 181,
+      "high": 967
     },
     {
       "week": "2011-06-27",
-      "actual": 261,
-      "pred": 521,
+      "actual": 259,
+      "pred": 497,
       "naive": 405,
-      "low": 155,
-      "high": 887
+      "average": 487,
+      "smooth": 523,
+      "low": 104,
+      "high": 890
     },
     {
       "week": "2011-07-04",
       "actual": 623,
-      "pred": 404,
-      "naive": 261,
-      "low": 48,
-      "high": 760
+      "pred": 401,
+      "naive": 259,
+      "average": 396,
+      "smooth": 470,
+      "low": 43,
+      "high": 759
     },
     {
       "week": "2011-07-11",
-      "actual": 384,
-      "pred": 527,
+      "actual": 380,
+      "pred": 523,
       "naive": 623,
-      "low": 171,
-      "high": 883
+      "average": 412,
+      "smooth": 501,
+      "low": 165,
+      "high": 881
     },
     {
       "week": "2011-07-18",
-      "actual": 464,
-      "pred": 396,
-      "naive": 384,
-      "low": 40,
-      "high": 752
+      "actual": 460,
+      "pred": 401,
+      "naive": 380,
+      "average": 417,
+      "smooth": 476,
+      "low": 43,
+      "high": 759
     },
     {
       "week": "2011-07-25",
-      "actual": 320,
-      "pred": 369,
-      "naive": 464,
-      "low": 13,
-      "high": 725
+      "actual": 316,
+      "pred": 370,
+      "naive": 460,
+      "average": 430,
+      "smooth": 473,
+      "low": 12,
+      "high": 728
     },
     {
       "week": "2011-08-01",
-      "actual": 415,
-      "pred": 414,
-      "naive": 320,
-      "low": 58,
-      "high": 770
+      "actual": 367,
+      "pred": 422,
+      "naive": 316,
+      "average": 445,
+      "smooth": 442,
+      "low": 64,
+      "high": 780
     },
     {
       "week": "2011-08-08",
       "actual": 198,
-      "pred": 432,
-      "naive": 415,
-      "low": 162,
-      "high": 702
+      "pred": 381,
+      "naive": 367,
+      "average": 381,
+      "smooth": 427,
+      "low": 79,
+      "high": 683
     },
     {
       "week": "2011-08-15",
-      "actual": 308,
-      "pred": 394,
+      "actual": 304,
+      "pred": 381,
       "naive": 198,
-      "low": 124,
-      "high": 664
+      "average": 335,
+      "smooth": 381,
+      "low": 79,
+      "high": 683
     },
     {
       "week": "2011-08-22",
       "actual": 624,
-      "pred": 353,
-      "naive": 308,
-      "low": 83,
-      "high": 623
+      "pred": 318,
+      "naive": 304,
+      "average": 296,
+      "smooth": 366,
+      "low": 16,
+      "high": 620
     },
     {
       "week": "2011-08-29",
       "actual": 879,
-      "pred": 444,
+      "pred": 424,
       "naive": 624,
-      "low": 173,
-      "high": 715
+      "average": 373,
+      "smooth": 417,
+      "low": 118,
+      "high": 730
     },
     {
       "week": "2011-09-05",
       "actual": 938,
-      "pred": 439,
+      "pred": 418,
       "naive": 879,
-      "low": 83,
-      "high": 795
+      "average": 501,
+      "smooth": 510,
+      "low": 60,
+      "high": 776
     },
     {
       "week": "2011-09-12",
       "actual": 617,
-      "pred": 611,
+      "pred": 581,
       "naive": 938,
-      "low": 255,
-      "high": 967
+      "average": 686,
+      "smooth": 595,
+      "low": 223,
+      "high": 939
     },
     {
       "week": "2011-09-19",
       "actual": 1065,
-      "pred": 585,
+      "pred": 611,
       "naive": 617,
-      "low": 229,
-      "high": 941
+      "average": 764,
+      "smooth": 600,
+      "low": 253,
+      "high": 969
     },
     {
       "week": "2011-09-26",
-      "actual": 1058,
-      "pred": 875,
+      "actual": 1038,
+      "pred": 870,
       "naive": 1065,
-      "low": 509,
-      "high": 1241
+      "average": 875,
+      "smooth": 693,
+      "low": 477,
+      "high": 1263
     },
     {
       "week": "2011-10-03",
       "actual": 679,
-      "pred": 1025,
-      "naive": 1058,
-      "low": 659,
-      "high": 1391
+      "pred": 1029,
+      "naive": 1038,
+      "average": 914,
+      "smooth": 762,
+      "low": 636,
+      "high": 1422
     },
     {
       "week": "2011-10-10",
-      "actual": 1934,
-      "pred": 946,
+      "actual": 1442,
+      "pred": 899,
       "naive": 679,
-      "low": 580,
-      "high": 1312
+      "average": 850,
+      "smooth": 745,
+      "low": 506,
+      "high": 1292
     },
     {
       "week": "2011-10-17",
       "actual": 1687,
-      "pred": 1141,
-      "naive": 1934,
-      "low": 775,
-      "high": 1507
+      "pred": 1111,
+      "naive": 1442,
+      "average": 1056,
+      "smooth": 885,
+      "low": 718,
+      "high": 1504
     },
     {
       "week": "2011-10-24",
-      "actual": 3502,
-      "pred": 1260,
+      "actual": 3190,
+      "pred": 1201,
       "naive": 1687,
-      "low": 825,
-      "high": 1695
+      "average": 1212,
+      "smooth": 1045,
+      "low": 747,
+      "high": 1655
     },
     {
       "week": "2011-10-31",
-      "actual": 1939,
-      "pred": 1532,
-      "naive": 3502,
-      "low": 1052,
-      "high": 2012
+      "actual": 1417,
+      "pred": 1454,
+      "naive": 3190,
+      "average": 1750,
+      "smooth": 1474,
+      "low": 999,
+      "high": 1909
     },
     {
       "week": "2011-11-07",
       "actual": 1337,
-      "pred": 2003,
-      "naive": 1939,
-      "low": 1523,
-      "high": 2483
+      "pred": 1508,
+      "naive": 1417,
+      "average": 1934,
+      "smooth": 1463,
+      "low": 1053,
+      "high": 1963
     },
     {
       "week": "2011-11-14",
       "actual": 1651,
-      "pred": 1737,
+      "pred": 1372,
       "naive": 1337,
-      "low": 1238,
-      "high": 2236
+      "average": 1908,
+      "smooth": 1438,
+      "low": 917,
+      "high": 1827
     },
     {
       "week": "2011-11-21",
-      "actual": 1175,
-      "pred": 1907,
+      "actual": 1055,
+      "pred": 1680,
       "naive": 1651,
-      "low": 1427,
-      "high": 2387
+      "average": 1899,
+      "smooth": 1480,
+      "low": 1226,
+      "high": 2134
     },
     {
       "week": "2011-11-28",
       "actual": 1078,
-      "pred": 1677,
-      "naive": 1175,
-      "low": 1178,
-      "high": 2176
+      "pred": 1525,
+      "naive": 1055,
+      "average": 1365,
+      "smooth": 1395,
+      "low": 1070,
+      "high": 1980
     }
   ],
   "BOX": [
     {
       "week": "2011-06-20",
-      "actual": 1849,
-      "pred": 2708,
-      "naive": 2735,
-      "low": 768,
-      "high": 4648
+      "actual": 1813,
+      "pred": 2830,
+      "naive": 2733,
+      "average": 2457,
+      "smooth": 2656,
+      "low": 1101,
+      "high": 4559
     },
     {
       "week": "2011-06-27",
-      "actual": 2272,
-      "pred": 2562,
-      "naive": 1849,
-      "low": 622,
-      "high": 4502
+      "actual": 2266,
+      "pred": 2595,
+      "naive": 1813,
+      "average": 2267,
+      "smooth": 1897,
+      "low": 866,
+      "high": 4324
     },
     {
       "week": "2011-07-04",
-      "actual": 2019,
-      "pred": 2491,
-      "naive": 2272,
-      "low": 843,
-      "high": 4139
+      "actual": 1983,
+      "pred": 2413,
+      "naive": 2266,
+      "average": 2176,
+      "smooth": 2229,
+      "low": 801,
+      "high": 4025
     },
     {
       "week": "2011-07-11",
       "actual": 2507,
-      "pred": 2187,
-      "naive": 2019,
-      "low": 539,
-      "high": 3835
+      "pred": 2101,
+      "naive": 1983,
+      "average": 2199,
+      "smooth": 2008,
+      "low": 489,
+      "high": 3713
     },
     {
       "week": "2011-07-18",
       "actual": 3712,
-      "pred": 2196,
+      "pred": 2124,
       "naive": 2507,
-      "low": 548,
-      "high": 3844
+      "average": 2142,
+      "smooth": 2457,
+      "low": 512,
+      "high": 3736
     },
     {
       "week": "2011-07-25",
       "actual": 3462,
-      "pred": 2717,
+      "pred": 2614,
       "naive": 3712,
-      "low": 1069,
-      "high": 4365
+      "average": 2617,
+      "smooth": 3587,
+      "low": 1002,
+      "high": 4226
     },
     {
       "week": "2011-08-01",
-      "actual": 3674,
-      "pred": 2788,
+      "actual": 3542,
+      "pred": 2740,
       "naive": 3462,
-      "low": 1140,
-      "high": 4436
+      "average": 2916,
+      "smooth": 3474,
+      "low": 1128,
+      "high": 4352
     },
     {
       "week": "2011-08-08",
-      "actual": 5312,
-      "pred": 3200,
-      "naive": 3674,
-      "low": 1592,
-      "high": 4808
+      "actual": 5311,
+      "pred": 3202,
+      "naive": 3542,
+      "average": 3306,
+      "smooth": 3535,
+      "low": 1608,
+      "high": 4796
     },
     {
       "week": "2011-08-15",
       "actual": 4315,
-      "pred": 4221,
-      "naive": 5312,
-      "low": 2573,
-      "high": 5869
+      "pred": 4304,
+      "naive": 5311,
+      "average": 4007,
+      "smooth": 5133,
+      "low": 2692,
+      "high": 5916
     },
     {
       "week": "2011-08-22",
       "actual": 4074,
-      "pred": 4168,
+      "pred": 4146,
       "naive": 4315,
-      "low": 2520,
-      "high": 5816
+      "average": 4158,
+      "smooth": 4397,
+      "low": 2534,
+      "high": 5758
     },
     {
       "week": "2011-08-29",
       "actual": 4390,
-      "pred": 3887,
+      "pred": 3731,
       "naive": 4074,
-      "low": 2239,
-      "high": 5535
+      "average": 4310,
+      "smooth": 4106,
+      "low": 2119,
+      "high": 5343
     },
     {
       "week": "2011-09-05",
-      "actual": 3711,
-      "pred": 3958,
+      "actual": 3691,
+      "pred": 3976,
       "naive": 4390,
-      "low": 2310,
-      "high": 5606
+      "average": 4522,
+      "smooth": 4362,
+      "low": 2364,
+      "high": 5588
     },
     {
       "week": "2011-09-12",
-      "actual": 4566,
-      "pred": 4053,
-      "naive": 3711,
-      "low": 2445,
-      "high": 5661
+      "actual": 4494,
+      "pred": 3945,
+      "naive": 3691,
+      "average": 4118,
+      "smooth": 3758,
+      "low": 2351,
+      "high": 5539
     },
     {
       "week": "2011-09-19",
-      "actual": 6032,
-      "pred": 4862,
-      "naive": 4566,
-      "low": 3254,
-      "high": 6470
+      "actual": 5973,
+      "pred": 4818,
+      "naive": 4494,
+      "average": 4162,
+      "smooth": 4420,
+      "low": 3224,
+      "high": 6412
     },
     {
       "week": "2011-09-26",
-      "actual": 4396,
-      "pred": 5118,
-      "naive": 6032,
-      "low": 3510,
-      "high": 6726
+      "actual": 4378,
+      "pred": 5154,
+      "naive": 5973,
+      "average": 4637,
+      "smooth": 5818,
+      "low": 3560,
+      "high": 6748
     },
     {
       "week": "2011-10-03",
-      "actual": 9511,
-      "pred": 4947,
-      "naive": 4396,
-      "low": 3339,
-      "high": 6555
+      "actual": 6916,
+      "pred": 5056,
+      "naive": 4378,
+      "average": 4634,
+      "smooth": 4522,
+      "low": 3462,
+      "high": 6650
     },
     {
       "week": "2011-10-10",
-      "actual": 7654,
-      "pred": 4704,
-      "naive": 9511,
-      "low": 3056,
-      "high": 6352
+      "actual": 7479,
+      "pred": 4692,
+      "naive": 6916,
+      "average": 5440,
+      "smooth": 6677,
+      "low": 3080,
+      "high": 6304
     },
     {
       "week": "2011-10-17",
-      "actual": 5332,
-      "pred": 6389,
-      "naive": 7654,
-      "low": 4741,
-      "high": 8037
+      "actual": 5328,
+      "pred": 6065,
+      "naive": 7479,
+      "average": 6186,
+      "smooth": 7399,
+      "low": 4453,
+      "high": 7677
     },
     {
       "week": "2011-10-24",
-      "actual": 5723,
-      "pred": 5895,
-      "naive": 5332,
-      "low": 4247,
-      "high": 7543
+      "actual": 5607,
+      "pred": 6166,
+      "naive": 5328,
+      "average": 6025,
+      "smooth": 5535,
+      "low": 4554,
+      "high": 7778
     },
     {
       "week": "2011-10-31",
-      "actual": 8055,
-      "pred": 5644,
-      "naive": 5723,
-      "low": 3996,
-      "high": 7292
+      "actual": 8050,
+      "pred": 5467,
+      "naive": 5607,
+      "average": 6332,
+      "smooth": 5600,
+      "low": 3855,
+      "high": 7079
     },
     {
       "week": "2011-11-07",
-      "actual": 7936,
-      "pred": 7114,
-      "naive": 8055,
-      "low": 5174,
-      "high": 9054
+      "actual": 7887,
+      "pred": 6841,
+      "naive": 8050,
+      "average": 6616,
+      "smooth": 7805,
+      "low": 5112,
+      "high": 8570
     },
     {
       "week": "2011-11-14",
-      "actual": 7295,
-      "pred": 8486,
-      "naive": 7936,
-      "low": 6546,
-      "high": 10426
+      "actual": 7283,
+      "pred": 7953,
+      "naive": 7887,
+      "average": 6718,
+      "smooth": 7879,
+      "low": 6224,
+      "high": 9682
     },
     {
       "week": "2011-11-21",
-      "actual": 4913,
-      "pred": 8175,
-      "naive": 7295,
-      "low": 6527,
-      "high": 9823
+      "actual": 4911,
+      "pred": 8118,
+      "naive": 7283,
+      "average": 7207,
+      "smooth": 7343,
+      "low": 6506,
+      "high": 9730
     },
     {
       "week": "2011-11-28",
-      "actual": 5780,
-      "pred": 6577,
-      "naive": 4913,
-      "low": 4637,
-      "high": 8517
+      "actual": 5760,
+      "pred": 6694,
+      "naive": 4911,
+      "average": 7033,
+      "smooth": 5154,
+      "low": 4965,
+      "high": 8423
     }
   ],
   "HEART": [
     {
       "week": "2011-06-20",
       "actual": 4102,
-      "pred": 7233,
-      "naive": 5525,
-      "low": 4983,
-      "high": 9483
+      "pred": 6966,
+      "naive": 5510,
+      "average": 5834,
+      "smooth": 6087,
+      "low": 4697,
+      "high": 9235
     },
     {
       "week": "2011-06-27",
-      "actual": 3821,
-      "pred": 5297,
+      "actual": 3809,
+      "pred": 5918,
       "naive": 4102,
-      "low": 2540,
-      "high": 8054
+      "average": 5099,
+      "smooth": 5888,
+      "low": 3330,
+      "high": 8506
     },
     {
       "week": "2011-07-04",
-      "actual": 3732,
-      "pred": 5173,
-      "naive": 3821,
-      "low": 2923,
-      "high": 7423
+      "actual": 3696,
+      "pred": 4931,
+      "naive": 3809,
+      "average": 4972,
+      "smooth": 5680,
+      "low": 2662,
+      "high": 7200
     },
     {
       "week": "2011-07-11",
-      "actual": 6559,
-      "pred": 4291,
-      "naive": 3732,
-      "low": 2041,
-      "high": 6541
+      "actual": 6517,
+      "pred": 4163,
+      "naive": 3696,
+      "average": 4279,
+      "smooth": 5482,
+      "low": 1894,
+      "high": 6432
     },
     {
       "week": "2011-07-18",
-      "actual": 8151,
-      "pred": 4927,
-      "naive": 6559,
-      "low": 2659,
-      "high": 7195
+      "actual": 7630,
+      "pred": 4818,
+      "naive": 6517,
+      "average": 4531,
+      "smooth": 5585,
+      "low": 2464,
+      "high": 7172
     },
     {
       "week": "2011-07-25",
-      "actual": 8676,
-      "pred": 5474,
-      "naive": 8151,
-      "low": 2717,
-      "high": 8231
+      "actual": 8670,
+      "pred": 5337,
+      "naive": 7630,
+      "average": 5413,
+      "smooth": 5790,
+      "low": 2749,
+      "high": 7925
     },
     {
       "week": "2011-08-01",
-      "actual": 6749,
-      "pred": 6161,
-      "naive": 8676,
-      "low": 3030,
-      "high": 9292
+      "actual": 6708,
+      "pred": 5803,
+      "naive": 8670,
+      "average": 6628,
+      "smooth": 6078,
+      "low": 2991,
+      "high": 8615
     },
     {
       "week": "2011-08-08",
-      "actual": 7091,
-      "pred": 6793,
-      "naive": 6749,
-      "low": 4036,
-      "high": 9550
+      "actual": 7079,
+      "pred": 6629,
+      "naive": 6708,
+      "average": 7381,
+      "smooth": 6141,
+      "low": 4041,
+      "high": 9217
     },
     {
       "week": "2011-08-15",
-      "actual": 5023,
-      "pred": 7101,
-      "naive": 7091,
-      "low": 4344,
-      "high": 9858
+      "actual": 4987,
+      "pred": 6894,
+      "naive": 7079,
+      "average": 7522,
+      "smooth": 6235,
+      "low": 4306,
+      "high": 9482
     },
     {
       "week": "2011-08-22",
-      "actual": 6241,
-      "pred": 7124,
-      "naive": 5023,
-      "low": 4367,
-      "high": 9881
+      "actual": 6097,
+      "pred": 6927,
+      "naive": 4987,
+      "average": 6861,
+      "smooth": 6110,
+      "low": 4339,
+      "high": 9515
     },
     {
       "week": "2011-08-29",
-      "actual": 6561,
-      "pred": 6871,
-      "naive": 6241,
-      "low": 4114,
-      "high": 9628
+      "actual": 6560,
+      "pred": 6569,
+      "naive": 6097,
+      "average": 6218,
+      "smooth": 6109,
+      "low": 3981,
+      "high": 9157
     },
     {
       "week": "2011-09-05",
-      "actual": 6848,
-      "pred": 6654,
-      "naive": 6561,
-      "low": 3897,
-      "high": 9411
+      "actual": 6833,
+      "pred": 6265,
+      "naive": 6560,
+      "average": 6181,
+      "smooth": 6154,
+      "low": 3677,
+      "high": 8853
     },
     {
       "week": "2011-09-12",
-      "actual": 7785,
-      "pred": 6955,
-      "naive": 6848,
-      "low": 4687,
-      "high": 9223
+      "actual": 7751,
+      "pred": 6943,
+      "naive": 6833,
+      "average": 6119,
+      "smooth": 6222,
+      "low": 4589,
+      "high": 9297
     },
     {
       "week": "2011-09-19",
-      "actual": 13430,
-      "pred": 7512,
-      "naive": 7785,
-      "low": 5244,
-      "high": 9780
+      "actual": 13402,
+      "pred": 7261,
+      "naive": 7751,
+      "average": 6810,
+      "smooth": 6375,
+      "low": 4907,
+      "high": 9615
     },
     {
       "week": "2011-09-26",
-      "actual": 9752,
-      "pred": 7915,
-      "naive": 13430,
-      "low": 5158,
-      "high": 10672
+      "actual": 9726,
+      "pred": 8082,
+      "naive": 13402,
+      "average": 8636,
+      "smooth": 7077,
+      "low": 5494,
+      "high": 10670
     },
     {
       "week": "2011-10-03",
-      "actual": 9838,
-      "pred": 9009,
-      "naive": 9752,
-      "low": 6252,
-      "high": 11766
+      "actual": 9837,
+      "pred": 8467,
+      "naive": 9726,
+      "average": 9428,
+      "smooth": 7342,
+      "low": 5879,
+      "high": 11055
     },
     {
       "week": "2011-10-10",
-      "actual": 8422,
-      "pred": 8951,
-      "naive": 9838,
-      "low": 6194,
-      "high": 11708
+      "actual": 8393,
+      "pred": 8781,
+      "naive": 9837,
+      "average": 10179,
+      "smooth": 7592,
+      "low": 6193,
+      "high": 11369
     },
     {
       "week": "2011-10-17",
-      "actual": 14429,
-      "pred": 9572,
-      "naive": 8422,
-      "low": 7304,
-      "high": 11840
+      "actual": 14428,
+      "pred": 9065,
+      "naive": 8393,
+      "average": 10340,
+      "smooth": 7672,
+      "low": 6711,
+      "high": 11419
     },
     {
       "week": "2011-10-24",
-      "actual": 9779,
-      "pred": 11027,
-      "naive": 14429,
-      "low": 8270,
-      "high": 13784
+      "actual": 9710,
+      "pred": 10807,
+      "naive": 14428,
+      "average": 10596,
+      "smooth": 8347,
+      "low": 8219,
+      "high": 13395
     },
     {
       "week": "2011-10-31",
-      "actual": 14525,
-      "pred": 10303,
-      "naive": 9779,
-      "low": 7546,
-      "high": 13060
+      "actual": 14509,
+      "pred": 10153,
+      "naive": 9710,
+      "average": 10592,
+      "smooth": 8484,
+      "low": 7565,
+      "high": 12741
     },
     {
       "week": "2011-11-07",
-      "actual": 12901,
-      "pred": 10193,
-      "naive": 14525,
-      "low": 7062,
-      "high": 13324
+      "actual": 12683,
+      "pred": 10006,
+      "naive": 14509,
+      "average": 11760,
+      "smooth": 9086,
+      "low": 7194,
+      "high": 12818
     },
     {
       "week": "2011-11-14",
-      "actual": 14483,
-      "pred": 11676,
-      "naive": 12901,
-      "low": 8545,
-      "high": 14807
+      "actual": 14339,
+      "pred": 11584,
+      "naive": 12683,
+      "average": 12832,
+      "smooth": 9446,
+      "low": 8772,
+      "high": 14396
     },
     {
       "week": "2011-11-21",
-      "actual": 12381,
-      "pred": 14946,
-      "naive": 14483,
-      "low": 12139,
-      "high": 17753
+      "actual": 12220,
+      "pred": 14645,
+      "naive": 14339,
+      "average": 12810,
+      "smooth": 9935,
+      "low": 11890,
+      "high": 17400
     },
     {
       "week": "2011-11-28",
-      "actual": 12816,
-      "pred": 13831,
-      "naive": 12381,
-      "low": 11024,
-      "high": 16638
+      "actual": 12794,
+      "pred": 14007,
+      "naive": 12220,
+      "average": 13438,
+      "smooth": 10164,
+      "low": 11252,
+      "high": 16762
     }
   ],
   "JAR": [
     {
       "week": "2011-06-20",
-      "actual": 1008,
-      "pred": 1642,
+      "actual": 936,
+      "pred": 1637,
       "naive": 1581,
-      "low": 250,
-      "high": 3034
+      "average": 1066,
+      "smooth": 1214,
+      "low": 909,
+      "high": 2365
     },
     {
       "week": "2011-06-27",
-      "actual": 615,
-      "pred": 1113,
-      "naive": 1008,
-      "low": 0,
-      "high": 2505
+      "actual": 603,
+      "pred": 1129,
+      "naive": 936,
+      "average": 963,
+      "smooth": 1131,
+      "low": 401,
+      "high": 1857
     },
     {
       "week": "2011-07-04",
-      "actual": 1264,
-      "pred": 741,
-      "naive": 615,
-      "low": 0,
-      "high": 1499
+      "actual": 1252,
+      "pred": 739,
+      "naive": 603,
+      "average": 988,
+      "smooth": 972,
+      "low": 38,
+      "high": 1440
     },
     {
       "week": "2011-07-11",
-      "actual": 1322,
-      "pred": 989,
-      "naive": 1264,
-      "low": 231,
-      "high": 1747
+      "actual": 1274,
+      "pred": 922,
+      "naive": 1252,
+      "average": 1093,
+      "smooth": 1056,
+      "low": 221,
+      "high": 1623
     },
     {
       "week": "2011-07-18",
-      "actual": 1408,
-      "pred": 1163,
-      "naive": 1322,
-      "low": 405,
-      "high": 1921
+      "actual": 1397,
+      "pred": 1070,
+      "naive": 1274,
+      "average": 1016,
+      "smooth": 1122,
+      "low": 369,
+      "high": 1771
     },
     {
       "week": "2011-07-25",
       "actual": 1135,
-      "pred": 1337,
-      "naive": 1408,
-      "low": 579,
-      "high": 2095
+      "pred": 1266,
+      "naive": 1397,
+      "average": 1132,
+      "smooth": 1204,
+      "low": 565,
+      "high": 1967
     },
     {
       "week": "2011-08-01",
-      "actual": 1140,
-      "pred": 1241,
+      "actual": 1121,
+      "pred": 1242,
       "naive": 1135,
-      "low": 483,
-      "high": 1999
+      "average": 1264,
+      "smooth": 1183,
+      "low": 541,
+      "high": 1943
     },
     {
       "week": "2011-08-08",
       "actual": 827,
-      "pred": 1236,
-      "naive": 1140,
-      "low": 537,
-      "high": 1935
+      "pred": 1217,
+      "naive": 1121,
+      "average": 1232,
+      "smooth": 1165,
+      "low": 560,
+      "high": 1874
     },
     {
       "week": "2011-08-15",
-      "actual": 1160,
-      "pred": 1254,
+      "actual": 1153,
+      "pred": 1223,
       "naive": 827,
-      "low": 555,
-      "high": 1953
+      "average": 1120,
+      "smooth": 1063,
+      "low": 566,
+      "high": 1880
     },
     {
       "week": "2011-08-22",
       "actual": 911,
-      "pred": 1182,
-      "naive": 1160,
-      "low": 483,
-      "high": 1881
+      "pred": 1119,
+      "naive": 1153,
+      "average": 1059,
+      "smooth": 1090,
+      "low": 462,
+      "high": 1776
     },
     {
       "week": "2011-08-29",
       "actual": 734,
-      "pred": 1129,
+      "pred": 1051,
       "naive": 911,
-      "low": 430,
-      "high": 1828
+      "average": 1003,
+      "smooth": 1036,
+      "low": 394,
+      "high": 1708
     },
     {
       "week": "2011-09-05",
       "actual": 1127,
-      "pred": 1023,
+      "pred": 955,
       "naive": 734,
-      "low": 324,
-      "high": 1722
+      "average": 906,
+      "smooth": 946,
+      "low": 298,
+      "high": 1612
     },
     {
       "week": "2011-09-12",
-      "actual": 1372,
-      "pred": 1046,
+      "actual": 1324,
+      "pred": 1009,
       "naive": 1127,
-      "low": 412,
-      "high": 1680
+      "average": 981,
+      "smooth": 1000,
+      "low": 366,
+      "high": 1652
     },
     {
       "week": "2011-09-19",
-      "actual": 1543,
-      "pred": 1240,
-      "naive": 1372,
-      "low": 606,
-      "high": 1874
+      "actual": 1542,
+      "pred": 1145,
+      "naive": 1324,
+      "average": 1024,
+      "smooth": 1097,
+      "low": 502,
+      "high": 1788
     },
     {
       "week": "2011-09-26",
       "actual": 1160,
-      "pred": 1439,
-      "naive": 1543,
-      "low": 805,
-      "high": 2073
+      "pred": 1349,
+      "naive": 1542,
+      "average": 1182,
+      "smooth": 1231,
+      "low": 706,
+      "high": 1992
     },
     {
       "week": "2011-10-03",
       "actual": 799,
-      "pred": 1183,
+      "pred": 1150,
       "naive": 1160,
-      "low": 549,
-      "high": 1817
+      "average": 1288,
+      "smooth": 1209,
+      "low": 507,
+      "high": 1793
     },
     {
       "week": "2011-10-10",
-      "actual": 974,
-      "pred": 1051,
+      "actual": 925,
+      "pred": 1022,
       "naive": 799,
-      "low": 417,
-      "high": 1685
+      "average": 1206,
+      "smooth": 1086,
+      "low": 379,
+      "high": 1665
     },
     {
       "week": "2011-10-17",
       "actual": 944,
-      "pred": 1183,
-      "naive": 974,
-      "low": 660,
-      "high": 1706
+      "pred": 1207,
+      "naive": 925,
+      "average": 1106,
+      "smooth": 1038,
+      "low": 681,
+      "high": 1733
     },
     {
       "week": "2011-10-24",
       "actual": 1104,
-      "pred": 1046,
+      "pred": 1033,
       "naive": 944,
-      "low": 523,
-      "high": 1569
+      "average": 957,
+      "smooth": 1010,
+      "low": 507,
+      "high": 1559
     },
     {
       "week": "2011-10-31",
-      "actual": 905,
-      "pred": 1137,
+      "actual": 904,
+      "pred": 1097,
       "naive": 1104,
-      "low": 614,
-      "high": 1660
+      "average": 943,
+      "smooth": 1038,
+      "low": 571,
+      "high": 1623
     },
     {
       "week": "2011-11-07",
-      "actual": 1181,
-      "pred": 969,
-      "naive": 905,
-      "low": 446,
-      "high": 1492
+      "actual": 1151,
+      "pred": 949,
+      "naive": 904,
+      "average": 969,
+      "smooth": 998,
+      "low": 423,
+      "high": 1475
     },
     {
       "week": "2011-11-14",
-      "actual": 1206,
-      "pred": 1057,
-      "naive": 1181,
-      "low": 534,
-      "high": 1580
+      "actual": 1205,
+      "pred": 998,
+      "naive": 1151,
+      "average": 1026,
+      "smooth": 1044,
+      "low": 472,
+      "high": 1524
     },
     {
       "week": "2011-11-21",
       "actual": 1341,
-      "pred": 1131,
-      "naive": 1206,
-      "low": 621,
-      "high": 1641
+      "pred": 1166,
+      "naive": 1205,
+      "average": 1091,
+      "smooth": 1092,
+      "low": 653,
+      "high": 1679
     },
     {
       "week": "2011-11-28",
-      "actual": 930,
-      "pred": 1225,
+      "actual": 929,
+      "pred": 1246,
       "naive": 1341,
-      "low": 715,
-      "high": 1735
+      "average": 1150,
+      "smooth": 1167,
+      "low": 733,
+      "high": 1759
     }
   ],
   "LIGHT": [
     {
       "week": "2011-06-20",
       "actual": 913,
-      "pred": 955,
+      "pred": 952,
       "naive": 930,
+      "average": 634,
+      "smooth": 496,
       "low": 290,
-      "high": 1620
+      "high": 1614
     },
     {
       "week": "2011-06-27",
-      "actual": 590,
-      "pred": 817,
+      "actual": 588,
+      "pred": 842,
       "naive": 913,
-      "low": 152,
-      "high": 1482
+      "average": 654,
+      "smooth": 538,
+      "low": 180,
+      "high": 1504
     },
     {
       "week": "2011-07-04",
       "actual": 541,
-      "pred": 638,
-      "naive": 590,
-      "low": 104,
-      "high": 1172
+      "pred": 619,
+      "naive": 588,
+      "average": 710,
+      "smooth": 543,
+      "low": 90,
+      "high": 1148
     },
     {
       "week": "2011-07-11",
       "actual": 223,
-      "pred": 496,
+      "pred": 503,
       "naive": 541,
+      "average": 743,
+      "smooth": 542,
       "low": 0,
-      "high": 1030
+      "high": 1032
     },
     {
       "week": "2011-07-18",
       "actual": 202,
-      "pred": 594,
+      "pred": 596,
       "naive": 223,
-      "low": 60,
-      "high": 1128
+      "average": 566,
+      "smooth": 511,
+      "low": 67,
+      "high": 1125
     },
     {
       "week": "2011-07-25",
-      "actual": 377,
-      "pred": 576,
+      "actual": 373,
+      "pred": 600,
       "naive": 202,
-      "low": 42,
-      "high": 1110
+      "average": 388,
+      "smooth": 480,
+      "low": 71,
+      "high": 1129
     },
     {
       "week": "2011-08-01",
       "actual": 788,
-      "pred": 405,
-      "naive": 377,
+      "pred": 414,
+      "naive": 373,
+      "average": 335,
+      "smooth": 469,
       "low": 0,
-      "high": 939
+      "high": 943
     },
     {
       "week": "2011-08-08",
       "actual": 1038,
-      "pred": 510,
+      "pred": 481,
       "naive": 788,
-      "low": 103,
-      "high": 917
+      "average": 396,
+      "smooth": 501,
+      "low": 44,
+      "high": 918
     },
     {
       "week": "2011-08-15",
       "actual": 622,
-      "pred": 563,
+      "pred": 533,
       "naive": 1038,
-      "low": 35,
-      "high": 1091
+      "average": 600,
+      "smooth": 555,
+      "low": 4,
+      "high": 1062
     },
     {
       "week": "2011-08-22",
       "actual": 941,
-      "pred": 440,
+      "pred": 539,
       "naive": 622,
-      "low": 0,
-      "high": 968
+      "average": 705,
+      "smooth": 561,
+      "low": 10,
+      "high": 1068
     },
     {
       "week": "2011-08-29",
       "actual": 1404,
-      "pred": 730,
+      "pred": 653,
       "naive": 941,
-      "low": 202,
-      "high": 1258
+      "average": 847,
+      "smooth": 599,
+      "low": 124,
+      "high": 1182
     },
     {
       "week": "2011-09-05",
-      "actual": 453,
-      "pred": 1038,
+      "actual": 441,
+      "pred": 1089,
       "naive": 1404,
-      "low": 504,
-      "high": 1572
+      "average": 1001,
+      "smooth": 680,
+      "low": 532,
+      "high": 1646
     },
     {
       "week": "2011-09-12",
       "actual": 449,
-      "pred": 882,
-      "naive": 453,
-      "low": 348,
-      "high": 1416
+      "pred": 838,
+      "naive": 441,
+      "average": 852,
+      "smooth": 656,
+      "low": 281,
+      "high": 1395
     },
     {
       "week": "2011-09-19",
-      "actual": 934,
-      "pred": 668,
+      "actual": 909,
+      "pred": 640,
       "naive": 449,
-      "low": 134,
-      "high": 1202
+      "average": 809,
+      "smooth": 635,
+      "low": 83,
+      "high": 1197
     },
     {
       "week": "2011-09-26",
       "actual": 644,
-      "pred": 796,
-      "naive": 934,
-      "low": 262,
-      "high": 1330
+      "pred": 821,
+      "naive": 909,
+      "average": 801,
+      "smooth": 663,
+      "low": 264,
+      "high": 1378
     },
     {
       "week": "2011-10-03",
-      "actual": 904,
-      "pred": 750,
+      "actual": 892,
+      "pred": 740,
       "naive": 644,
-      "low": 216,
-      "high": 1284
+      "average": 611,
+      "smooth": 661,
+      "low": 183,
+      "high": 1297
     },
     {
       "week": "2011-10-10",
       "actual": 419,
-      "pred": 876,
-      "naive": 904,
-      "low": 342,
-      "high": 1410
+      "pred": 863,
+      "naive": 892,
+      "average": 724,
+      "smooth": 684,
+      "low": 306,
+      "high": 1420
     },
     {
       "week": "2011-10-17",
       "actual": 778,
-      "pred": 598,
+      "pred": 578,
       "naive": 419,
-      "low": 70,
-      "high": 1126
+      "average": 716,
+      "smooth": 657,
+      "low": 49,
+      "high": 1107
     },
     {
       "week": "2011-10-24",
-      "actual": 5878,
-      "pred": 744,
+      "actual": 5874,
+      "pred": 776,
       "naive": 778,
-      "low": 216,
-      "high": 1272
+      "average": 683,
+      "smooth": 669,
+      "low": 247,
+      "high": 1305
     },
     {
       "week": "2011-10-31",
-      "actual": 3216,
-      "pred": 955,
-      "naive": 5878,
-      "low": 421,
-      "high": 1489
+      "actual": 3207,
+      "pred": 858,
+      "naive": 5874,
+      "average": 1991,
+      "smooth": 1190,
+      "low": 301,
+      "high": 1415
     },
     {
       "week": "2011-11-07",
       "actual": 3545,
-      "pred": 1072,
-      "naive": 3216,
-      "low": 487,
-      "high": 1657
+      "pred": 953,
+      "naive": 3207,
+      "average": 2570,
+      "smooth": 1392,
+      "low": 305,
+      "high": 1601
     },
     {
       "week": "2011-11-14",
-      "actual": 5673,
-      "pred": 2086,
+      "actual": 5657,
+      "pred": 1949,
       "naive": 3545,
-      "low": 1421,
-      "high": 2751
+      "average": 3351,
+      "smooth": 1607,
+      "low": 1287,
+      "high": 2611
     },
     {
       "week": "2011-11-21",
       "actual": 3143,
-      "pred": 3912,
-      "naive": 5673,
-      "low": 3247,
-      "high": 4577
+      "pred": 3867,
+      "naive": 5657,
+      "average": 4571,
+      "smooth": 2012,
+      "low": 3205,
+      "high": 4529
     },
     {
       "week": "2011-11-28",
       "actual": 5362,
-      "pred": 3630,
+      "pred": 3618,
       "naive": 3143,
-      "low": 2956,
-      "high": 4304
+      "average": 3888,
+      "smooth": 2125,
+      "low": 2949,
+      "high": 4287
     }
   ]
 }

@@ -1,15 +1,20 @@
-"""Expanding-window, pooled one-step forecasts with prequential intervals."""
+"""Replay 2011 week by week: refit, forecast one week ahead, then look."""
 
 import csv
 import json
-from pathlib import Path
-from statistics import median, mean
 from math import ceil
+from pathlib import Path
+from statistics import mean, median
+
 from sklearn.ensemble import GradientBoostingRegressor
 
+from evaluate import choose_alpha, moving_average, smooth
+
 ROOT = Path(__file__).resolve().parents[1]
+FIRST_TARGET = 6  # features need six weeks of history
 WARMUP = 16
 EVAL_START = 28
+SETTINGS = {"n_estimators": 48, "max_depth": 2}
 
 
 def features(history):
@@ -23,21 +28,20 @@ def features(history):
     ], scale
 
 
-def forecast(series, origin):
+def forecast(series, origin, settings=SETTINGS):
     """No target or feature at or after origin enters the fit."""
     x, y = [], []
     for values in series.values():
-        for t in range(6, origin):
+        for t in range(FIRST_TARGET, origin):
             row, scale = features(values[:t])
             x.append(row)
             y.append(values[t] / scale)
     model = GradientBoostingRegressor(
         loss="absolute_error",
-        n_estimators=48,
         learning_rate=0.05,
-        max_depth=2,
         min_samples_leaf=6,
         random_state=17,
+        **settings,
     )
     model.fit(x, y)
     out = {}
@@ -52,47 +56,74 @@ def radius(errors, level=0.8):
     return sorted(errors)[rank - 1]
 
 
-def backtest(weeks, series):
+def backtest(weeks, series, settings=SETTINGS):
+    """Return {group: {"alpha", "calibration", "evaluation"}}.
+
+    Weeks 16-27 are practice: their misses set the ranges and the smoothing
+    factor used in the scored weeks, 28-51. During practice the smoothing
+    factor is re-chosen each week from earlier weeks, so the smoothed average
+    is not judged on the same weeks that tuned it.
+    """
     errors = {key: [] for key in series}
-    results = {key: [] for key in series}
+    results = {
+        key: {
+            "alpha": choose_alpha(values, WARMUP, EVAL_START),
+            "calibration": [],
+            "evaluation": [],
+        }
+        for key, values in series.items()
+    }
     for i in range(WARMUP, len(weeks)):
-        estimates = forecast(series, i)
-        for group, pred in estimates.items():
-            actual = series[group][i]
+        for group, pred in forecast(series, i, settings).items():
+            history, actual = series[group][:i], series[group][i]
+            alpha = (
+                results[group]["alpha"]
+                if i >= EVAL_START
+                else choose_alpha(series[group], FIRST_TARGET, i)
+            )
+            row = dict(
+                week=weeks[i],
+                actual=actual,
+                pred=pred,
+                naive=history[-1],
+                average=round(moving_average(history)),
+                smooth=round(smooth(history, alpha)),
+            )
             if i >= EVAL_START:
                 r = radius(errors[group])
-                results[group].append(
-                    dict(
-                        week=weeks[i],
-                        actual=actual,
-                        pred=pred,
-                        naive=series[group][i - 1],
-                        low=max(0, pred - r),
-                        high=pred + r,
-                    )
-                )
+                row.update(low=max(0, pred - r), high=pred + r)
+                results[group]["evaluation"].append(row)
+            else:
+                results[group]["calibration"].append(row)
             errors[group].append(abs(actual - pred))
     return results
 
 
-def run():
-    with (ROOT / "weekly.csv").open(encoding="utf8") as f:
+def load(name="weekly.csv"):
+    with (ROOT / name).open(encoding="utf8") as f:
         rows = list(csv.DictReader(f))
     weeks = [r["week"] for r in rows]
-    series = {key: [int(r[key]) for r in rows] for key in rows[0] if key != "week"}
-    results = backtest(weeks, series)
-    for group, records in results.items():
-        print(
-            group,
-            *[
-                round(mean(abs(r[k] - r["actual"]) for r in records), 1)
-                for k in ["pred", "naive"]
-            ],
-            sum(r["low"] <= r["actual"] <= r["high"] for r in records),
-        )
-    (ROOT / "src" / "forecast.json").write_text(
-        json.dumps(results, indent=2) + "\n", encoding="utf8"
+    return weeks, {k: [int(r[k]) for r in rows] for k in rows[0] if k != "week"}
+
+
+def write_json(path, value):
+    # newline="\n" keeps the file identical on Windows and in CI.
+    path.write_text(json.dumps(value, indent=2) + "\n", encoding="utf8", newline="\n")
+
+
+def run():
+    results = backtest(*load())
+    write_json(
+        ROOT / "src" / "forecast.json",
+        {group: result["evaluation"] for group, result in results.items()},
     )
+    for group, result in results.items():
+        rows = result["evaluation"]
+        misses = [
+            round(mean(abs(r[k] - r["actual"]) for r in rows), 1)
+            for k in ("pred", "naive", "average", "smooth")
+        ]
+        print(group, *misses)
 
 
 if __name__ == "__main__":
